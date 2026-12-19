@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/dapur-rasio-by-khalifa/',
+    base: '/dapur-rasio/',
     plugins: [
       react(),
       tailwindcss(),
