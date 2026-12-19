@@ -108,8 +108,8 @@ export const WorkshopHub: React.FC<WorkshopHubProps> = ({
             <img
               src={
                 progress.profile?.gender === 'cowok'
-                  ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-                  : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg'
+                  ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+                  : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg'
               }
               alt="Cucu Penerus Warung Mbah Joyo di Dapur Bojonegoro"
               referrerPolicy="no-referrer"
@@ -180,7 +180,7 @@ export const WorkshopHub: React.FC<WorkshopHubProps> = ({
           <div className="space-y-4">
             <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-2 border-[#DFC9B4] bg-[#CBE8EC]">
               <img
-                src="/src/assets/images/peta_misi_jatim_editorial_1797410983305.jpg"
+                src="/dapur-rasio/src/assets/images/peta_misi_jatim_editorial_1797410983305.jpg"
                 alt="Peta ilustrasi misi kuliner menampilkan ikon Bojonegoro, Tuban, Lamongan, Gresik, Surabaya, Pasuruan, Madiun, dan Malang"
                 referrerPolicy="no-referrer"
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover"

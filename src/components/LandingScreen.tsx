@@ -171,7 +171,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
           <section className="kawaii-card overflow-hidden bg-white p-5 sm:p-6">
             <div className="relative mx-auto max-w-3xl overflow-hidden rounded-[22px] border-2 border-[#EFE2D3]">
               <img
-                src="/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg"
+                src="/dapur-rasio/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg"
                 alt="Warung Mbah Joyo di Bojonegoro"
                 referrerPolicy="no-referrer"
                 className="aspect-video w-full object-cover"
@@ -201,7 +201,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
               <div className="kawaii-soft-card overflow-hidden bg-[#FFF9EC] p-3 text-center">
                 <img
-                  src="/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg"
+                  src="/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg"
                   alt="Ledre Bojonegoro untuk materi Konsep Rasio"
                   referrerPolicy="no-referrer"
                   className="h-36 w-full rounded-2xl object-cover"
@@ -216,7 +216,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
 
               <div className="kawaii-soft-card overflow-hidden bg-[#F2FBF7] p-3 text-center">
                 <img
-                  src="/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg"
+                  src="/dapur-rasio/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg"
                   alt="Soto Lamongan untuk materi Skala"
                   referrerPolicy="no-referrer"
                   className="h-36 w-full rounded-2xl object-cover"
@@ -231,7 +231,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
 
               <div className="kawaii-soft-card overflow-hidden bg-[#FFF0F3] p-3 text-center">
                 <img
-                  src="/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg"
+                  src="/dapur-rasio/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg"
                   alt="Rawon Jawa Timur untuk materi Laju Perubahan Satuan"
                   referrerPolicy="no-referrer"
                   className="h-36 w-full rounded-2xl object-cover"
@@ -392,7 +392,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                     }`}
                   >
                     <img
-                      src="/src/assets/images/karakter_cucu_cewek_1797407448725.jpg"
+                      src="/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg"
                       alt="Karakter Cewek di Dapur"
                       referrerPolicy="no-referrer"
                       className="h-28 w-28 rounded-xl bg-[#FFF9EC] object-cover"
@@ -415,7 +415,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                     }`}
                   >
                     <img
-                      src="/src/assets/images/karakter_cucu_cowok_1797407447597.jpg"
+                      src="/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg"
                       alt="Karakter Cowok di Dapur"
                       referrerPolicy="no-referrer"
                       className="h-28 w-28 rounded-xl bg-[#FFF9EC] object-cover"

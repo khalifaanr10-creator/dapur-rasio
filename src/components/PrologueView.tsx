@@ -22,8 +22,8 @@ export const PrologueView: React.FC<PrologueViewProps> = ({
   const activeImageUrl =
     slide.id === 3
       ? gender === 'cowok'
-        ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-        : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg'
+        ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+        : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg'
       : slide.imageUrl;
 
   return (

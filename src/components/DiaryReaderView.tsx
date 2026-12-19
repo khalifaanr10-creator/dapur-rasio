@@ -23,24 +23,24 @@ interface DiaryReaderViewProps {
 function getChapterPhoto(sectionId: string): { img: string; caption: string } {
   if (sectionId === 'catatan_01' || sectionId === 'resep_keluarga') {
     return {
-      img: '/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
+      img: '/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
       caption: 'Ledre Pisang Raja — Warisan Dapur Warung Mbah Joyo',
     };
   }
   if (sectionId === 'catatan_02' || sectionId === 'peta_perjalanan') {
     return {
-      img: '/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
+      img: '/dapur-rasio/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
       caption: 'Soto Ayam Lamongan — Perjalanan Pesisir Utara Jawa Timur',
     };
   }
   if (sectionId === 'catatan_03' || sectionId === 'tips_usaha') {
     return {
-      img: '/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
+      img: '/dapur-rasio/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
       caption: 'Rawon Jawa Timur — Mengelola Bahan & Pengiriman Hemat',
     };
   }
   return {
-    img: '/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
+    img: '/dapur-rasio/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
     caption: 'Warung Mbah Joyo di Bojonegoro — Pusat Kuliner Jawa Timur',
   };
 }

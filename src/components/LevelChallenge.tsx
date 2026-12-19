@@ -226,8 +226,8 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
 
   const studentImg =
     gender === 'cowok'
-      ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-      : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
+      ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+      : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
 
   useEffect(() => {
     return () => {
@@ -985,7 +985,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
     {
       label: 'Tepung Beras',
       unit: 'gram',
-      img: '/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
       val: l1TepungBeras,
       set: setL1TepungBeras,
       step: 150,
@@ -994,7 +994,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
     {
       label: 'Tepung Tapioka',
       unit: 'gram',
-      img: '/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
       val: l1Tapioka,
       set: setL1Tapioka,
       step: 50,
@@ -1003,7 +1003,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
     {
       label: 'Gula Pasir',
       unit: 'gram',
-      img: '/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
       val: l1Gula,
       set: setL1Gula,
       step: 100,
@@ -1012,7 +1012,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
     {
       label: 'Santan Cair',
       unit: 'ml',
-      img: '/src/assets/images/bahan_santan_cair_1796876806676.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg',
       val: l1Santan,
       set: setL1Santan,
       step: 250,
@@ -1261,7 +1261,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                       <img
-                        src="/src/assets/images/bahan_pisang_raja_1796876806283.jpg"
+                        src="/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg"
                         alt="Olesan Pisang Raja dan Gula"
                         referrerPolicy="no-referrer"
                         className="h-12 w-12 rounded-xl border-2 border-white object-cover shadow-2xs"
@@ -1306,7 +1306,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
                           setL1GlazeChoice(opt.id);
                           setStatusMsg(null);
                           triggerL1Pour(
-                            '/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
+                            '/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
                             'Olesan Pisang Raja & Gula'
                           );
                         }}
@@ -1632,7 +1632,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
                             className="flex flex-col items-center"
                           >
                             <img
-                              src="/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg"
+                              src="/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg"
                               alt="30 Gulung Ledre Selesai Digulung"
                               referrerPolicy="no-referrer"
                               className="h-24 w-36 rounded-xl border-2 border-[#80C8AE] object-cover shadow-sm"
@@ -3830,7 +3830,7 @@ export const LevelChallenge: React.FC<LevelChallengeProps> = ({
                   <div className="grid items-center gap-4 rounded-2xl border border-[#E2F3EC] bg-[#F7FCFA] p-3 sm:grid-cols-12">
                     <div className="relative overflow-hidden rounded-xl border-2 border-[#D4E9E1] bg-white sm:col-span-5">
                       <img
-                        src="/src/assets/images/kemas_rawon_tauge_1797240906809.jpg"
+                        src="/dapur-rasio/src/assets/images/kemas_rawon_tauge_1797240906809.jpg"
                         alt="Kemasan mangkuk Rawon Daging dengan tauge segar, telur asin, dan jeruk nipis"
                         referrerPolicy="no-referrer"
                         className={`aspect-4/3 w-full object-cover transition-all duration-300 ${

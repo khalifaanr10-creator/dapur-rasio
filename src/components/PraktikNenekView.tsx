@@ -125,8 +125,8 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
 
   const studentImg =
     gender === 'cowok'
-      ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-      : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
+      ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+      : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
 
   const triggerPourEffect = (img: string, label: string) => {
     setPouringItem({ img, label });
@@ -351,13 +351,13 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
     {
       name: 'Tepung Beras',
       targetHint: 'Contoh dasar: 3×',
-      img: '/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
       unit: '50 g / takar',
       count: riceScoops,
       color: 'bg-[#FFF9EC] border-[#F2C97D]',
       onAdd: () => {
         setRiceScoops((v) => v + 1);
-        triggerPourEffect('/src/assets/images/bahan_tepung_beras_1796876806009.jpg', 'Tepung Beras');
+        triggerPourEffect('/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg', 'Tepung Beras');
         setNenekFeedback('Tuang 1 takar tepung beras! Teruskan sesuai rasio 3 : 1 : 2 ya, Nak.');
       },
       onRemove: () => {
@@ -369,14 +369,14 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
     {
       name: 'Tepung Tapioka',
       targetHint: 'Contoh dasar: 1×',
-      img: '/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
       unit: '50 g / takar',
       count: tapiocaScoops,
       color: 'bg-[#F5F9FF] border-[#C7DFF8]',
       onAdd: () => {
         setTapiocaScoops((v) => v + 1);
         triggerPourEffect(
-          '/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
+          '/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
           'Tepung Tapioka'
         );
         setNenekFeedback('Tepung tapioka dituang! Ini yang bikin kulit Ledre renyah.');
@@ -390,13 +390,13 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
     {
       name: 'Gula Pasir',
       targetHint: 'Contoh dasar: 2×',
-      img: '/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
       unit: '50 g / takar',
       count: sugarScoops,
       color: 'bg-[#FFF0F3] border-[#F6C8CF]',
       onAdd: () => {
         setSugarScoops((v) => v + 1);
-        triggerPourEffect('/src/assets/images/bahan_gula_pasir_1796876806436.jpg', 'Gula Pasir');
+        triggerPourEffect('/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg', 'Gula Pasir');
         setNenekFeedback('Gula pasir masuk! Jaga rasionya supaya manisnya pas.');
       },
       onRemove: () => {
@@ -408,13 +408,13 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
     {
       name: 'Santan Cair',
       targetHint: 'Minimal 1×',
-      img: '/src/assets/images/bahan_santan_cair_1796876806676.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg',
       unit: '250 ml / gelas',
       count: coconutCups,
       color: 'bg-[#F2FBF7] border-[#9AD8C2]',
       onAdd: () => {
         setCoconutCups((v) => v + 1);
-        triggerPourEffect('/src/assets/images/bahan_santan_cair_1796876806676.jpg', 'Santan Cair');
+        triggerPourEffect('/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg', 'Santan Cair');
         setNenekFeedback('Santan cair dituang lembut ke dalam mangkuk!');
       },
       onRemove: () => {
@@ -426,13 +426,13 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
     {
       name: 'Pisang Raja Halus',
       targetHint: 'Minimal 1×',
-      img: '/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
+      img: '/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
       unit: '100 g / potong',
       count: bananaSlices,
       color: 'bg-[#FFE7B8]/55 border-[#F5C57A]',
       onAdd: () => {
         setBananaSlices((v) => v + 1);
-        triggerPourEffect('/src/assets/images/bahan_pisang_raja_1796876806283.jpg', 'Pisang Raja');
+        triggerPourEffect('/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg', 'Pisang Raja');
         setNenekFeedback('Harumnya pisang raja asli Bojonegoro!');
       },
       onRemove: () => {
@@ -460,7 +460,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
               src={
                 levelId === 'level2'
                   ? studentImg
-                  : '/src/assets/images/karakter_nenek_dapur_1796874327918.jpg'
+                  : '/dapur-rasio/src/assets/images/karakter_nenek_dapur_1796874327918.jpg'
               }
               alt={levelId === 'level2' ? `${studentName} Siap Perjalanan Peta` : 'Nenek di Dapur Bojonegoro'}
               referrerPolicy="no-referrer"
@@ -747,7 +747,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
                 <div className="mt-2 flex flex-wrap justify-center gap-2 text-xs font-bold">
                   <span className="inline-flex items-center gap-1 rounded-lg bg-[#FFE7B8] px-2.5 py-1 text-[#6B4A14] tabular-nums">
                     <img
-                      src="/src/assets/images/bahan_tepung_beras_1796876806009.jpg"
+                      src="/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg"
                       alt=""
                       className="h-4 w-4 rounded-xs object-cover"
                     />
@@ -755,7 +755,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-lg bg-[#DCEBFF] px-2.5 py-1 text-[#2C4770] tabular-nums">
                     <img
-                      src="/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg"
+                      src="/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg"
                       alt=""
                       className="h-4 w-4 rounded-xs object-cover"
                     />
@@ -763,7 +763,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-lg bg-[#FFF0F3] px-2.5 py-1 text-[#872924] tabular-nums">
                     <img
-                      src="/src/assets/images/bahan_gula_pasir_1796876806436.jpg"
+                      src="/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg"
                       alt=""
                       className="h-4 w-4 rounded-xs object-cover"
                     />
@@ -771,7 +771,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-lg bg-[#CDEFE3] px-2.5 py-1 text-[#1D5B47] tabular-nums">
                     <img
-                      src="/src/assets/images/bahan_santan_cair_1796876806676.jpg"
+                      src="/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg"
                       alt=""
                       className="h-4 w-4 rounded-xs object-cover"
                     />
@@ -779,7 +779,7 @@ export const PraktikNenekView: React.FC<PraktikNenekViewProps> = ({
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-lg bg-[#FFF9EC] px-2.5 py-1 text-[#6B526B] tabular-nums">
                     <img
-                      src="/src/assets/images/bahan_pisang_raja_1796876806283.jpg"
+                      src="/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg"
                       alt=""
                       className="h-4 w-4 rounded-xs object-cover"
                     />

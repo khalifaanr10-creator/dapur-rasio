@@ -80,8 +80,8 @@ export const OrientationRoomView: React.FC<OrientationRoomViewProps> = ({
 
   const charImg =
     profile.gender === 'cowok'
-      ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-      : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
+      ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+      : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
 
   return (
     <div className="min-h-screen bg-[#FFF9EC] px-4 py-6 sm:px-6">

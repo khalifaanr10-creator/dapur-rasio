@@ -13,14 +13,14 @@ import { playCorrectSound } from '../utils/soundEngine';
 
 function getRatioBoxIngredientImage(label?: string): string | null {
   const lower = (label || '').toLowerCase();
-  if (lower.includes('tepung beras')) return '/src/assets/images/bahan_tepung_beras_1796876806009.jpg';
-  if (lower.includes('tapioka')) return '/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg';
-  if (lower.includes('gula')) return '/src/assets/images/bahan_gula_pasir_1796876806436.jpg';
-  if (lower.includes('santan')) return '/src/assets/images/bahan_santan_cair_1796876806676.jpg';
+  if (lower.includes('tepung beras')) return '/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg';
+  if (lower.includes('tapioka')) return '/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg';
+  if (lower.includes('gula')) return '/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg';
+  if (lower.includes('santan')) return '/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg';
   if (lower.includes('air matang') || lower.includes('air')) {
-    return '/src/assets/images/bahan_air_matang_1796881338455.jpg';
+    return '/dapur-rasio/src/assets/images/bahan_air_matang_1796881338455.jpg';
   }
-  if (lower.includes('pisang')) return '/src/assets/images/bahan_pisang_raja_1796876806283.jpg';
+  if (lower.includes('pisang')) return '/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg';
   return null;
 }
 

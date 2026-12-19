@@ -2,7 +2,7 @@
 
 const MUTE_STORAGE_KEY = 'pk_matematika_jatim_muted_v1';
 const BACKSOUND_URL =
-  '/assets/aistudio/LAGU_KEDATANGAN_STASIUN_SURABAYA_GUBENG____REK_AYO_REK__New_Version_-_Jazz__e78aec89.mp3';
+  `${import.meta.env.BASE_URL}assets/aistudio/LAGU_KEDATANGAN_STASIUN_SURABAYA_GUBENG____REK_AYO_REK__New_Version_-_Jazz__e78aec89.mp3`;
 const BACKSOUND_VOLUME = 0.012; // Whisper-soft ambient volume so it stays faint and never distracts students
 
 let sharedCtx: AudioContext | null = null;

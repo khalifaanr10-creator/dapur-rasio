@@ -87,7 +87,7 @@ const C6_PRESETS: C6Preset[] = [
     label: 'Kreasi Surabaya',
     dishName: 'Lontong Balap Spesial Warung Mbah Joyo',
     originCity: 'Kota Surabaya',
-    imageUrl: '/src/assets/images/kemas_rawon_tauge_1797240906809.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kemas_rawon_tauge_1797240906809.jpg',
     basePortions: 5,
     targetPortions: 25,
     ingredientAName: 'Tauge segar',
@@ -110,7 +110,7 @@ const C6_PRESETS: C6Preset[] = [
     label: 'Ledre Pisang',
     dishName: 'Ledre Pisang Raja Cokelat Mbah Joyo',
     originCity: 'Kab. Gresik',
-    imageUrl: '/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
     basePortions: 10,
     targetPortions: 40,
     ingredientAName: 'Tepung beras',
@@ -133,7 +133,7 @@ const C6_PRESETS: C6Preset[] = [
     label: 'Soto Koya',
     dishName: 'Soto Ayam Koya Udang Gurih',
     originCity: 'Kab. Lamongan',
-    imageUrl: '/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
     basePortions: 4,
     targetPortions: 24,
     ingredientAName: 'Ayam suwir',
@@ -156,7 +156,7 @@ const C6_PRESETS: C6Preset[] = [
     label: 'Rawon Iga',
     dishName: 'Rawon Iga Kluwek Spesial Nusantara',
     originCity: 'Kota Malang',
-    imageUrl: '/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
     basePortions: 10,
     targetPortions: 50,
     ingredientAName: 'Daging sapi',
@@ -180,27 +180,27 @@ const QUICK_INGREDIENT_CHIPS = [
   {
     name: 'Tepung beras',
     color: '#FFFFFF',
-    img: '/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
+    img: '/dapur-rasio/src/assets/images/bahan_tepung_beras_1796876806009.jpg',
   },
   {
     name: 'Tepung tapioka',
     color: '#FAF3E3',
-    img: '/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
+    img: '/dapur-rasio/src/assets/images/bahan_tepung_tapioka_1796876805400.jpg',
   },
   {
     name: 'Gula pasir',
     color: '#FFE59E',
-    img: '/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
+    img: '/dapur-rasio/src/assets/images/bahan_gula_pasir_1796876806436.jpg',
   },
   {
     name: 'Santan cair',
     color: '#FFFDF6',
-    img: '/src/assets/images/bahan_santan_cair_1796876806676.jpg',
+    img: '/dapur-rasio/src/assets/images/bahan_santan_cair_1796876806676.jpg',
   },
   {
     name: 'Pisang raja',
     color: '#F5B841',
-    img: '/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
+    img: '/dapur-rasio/src/assets/images/bahan_pisang_raja_1796876806283.jpg',
   },
 ];
 
@@ -290,8 +290,8 @@ export const C6ProjectStudio: React.FC<C6ProjectStudioProps> = ({
   const firstName = displayName.split(/\s+/)[0] || 'Siswa';
   const studentImg =
     gender === 'cowok'
-      ? '/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
-      : '/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
+      ? '/dapur-rasio/src/assets/images/karakter_cucu_cowok_1797407447597.jpg'
+      : '/dapur-rasio/src/assets/images/karakter_cucu_cewek_1797407448725.jpg';
 
   const initialPreset =
     C6_PRESETS.find((p) => p.dishName === existing?.dishName) ||
@@ -1757,7 +1757,7 @@ export const C6ProjectStudio: React.FC<C6ProjectStudioProps> = ({
               {/* Animated Map + Physical Extending Ruler */}
               <div className="relative overflow-hidden rounded-2xl border-2 border-[#C7DFF8] bg-white">
                 <img
-                  src="/src/assets/images/peta_kuliner_jatim_banner_1796876807773.jpg"
+                  src="/dapur-rasio/src/assets/images/peta_kuliner_jatim_banner_1796876807773.jpg"
                   alt="Latar peta perjalanan Jawa Timur"
                   referrerPolicy="no-referrer"
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"

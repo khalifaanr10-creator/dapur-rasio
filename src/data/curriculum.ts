@@ -71,7 +71,7 @@ export const PROLOGUE_SLIDES: PrologueSlide[] = [
     title: 'Warung Mbah Joyo di Bojonegoro',
     subtitle: 'Langkah Awal Mengenal Peninggalan Keluarga',
     sceneBadge: 'Babak 1 — Warung Mbah Joyo',
-    imageUrl: '/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
     javaneseQuote:
       '“Sugeng rawuh ing pawon kulawarga, Putuku. Ing kene Mbah Joyo ngukir rasa lan crita wiwit enom.”',
     indonesianTranslation:
@@ -85,7 +85,7 @@ export const PROLOGUE_SLIDES: PrologueSlide[] = [
     title: 'Surat Terakhir dari Mbah Joyo',
     subtitle: 'Amanah Melanjutkan Warung Mbah Joyo',
     sceneBadge: 'Babak 2 — Surat Wasiat Mbah Joyo',
-    imageUrl: '/src/assets/images/surat_wasiat_mbah_1797407451296.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/surat_wasiat_mbah_1797407451296.jpg',
     javaneseQuote:
       '“Putuku sing pinter, aja wedi nyoba. Resep kulawarga iki titipane Mbah supaya terus urip nganti tekan kutha-kutha liya ing Jawa Timur.”',
     indonesianTranslation:
@@ -99,7 +99,7 @@ export const PROLOGUE_SLIDES: PrologueSlide[] = [
     title: 'Buku Harian Mbah Joyo, Resep & Peta Jawa Timur',
     subtitle: 'Bekal Ilmu Rasio untuk Berkeliling Jawa Timur',
     sceneBadge: 'Babak 3 — Resep & Peta Perjalanan',
-    imageUrl: '/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
     javaneseQuote:
       '“Kabeh cathetan wis tak tulis nganggo basa sing gampang. Yen bingung, bukaken maneh Buku Harian lan Peta Jawa Timur iki.”',
     indonesianTranslation:
@@ -113,7 +113,7 @@ export const PROLOGUE_SLIDES: PrologueSlide[] = [
     title: 'Semua Catatan Sudah Lengkap di Buku Harian',
     subtitle: 'Bekal Ilmu Sudah Siap di Catatan Mbah Joyo',
     sceneBadge: 'Babak 4 — Siap Berangkat!',
-    imageUrl: '/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
     javaneseQuote:
       '“Ayo diwiwiti kanthi bismillah lan rasa seneng. Kabeh cathetan wis cukup ing buku harian, Bojonegoro dadi titik kawitanmu!”',
     indonesianTranslation:
@@ -169,7 +169,7 @@ export const LEVELS_CONFIG: Record<LevelId, LevelConfig> = {
     textbookRef: 'Membandingkan dua besaran dan menyederhanakan takaran resep',
     dishName: 'Ledre Pisang Raja',
     cityOrigin: 'Kab. Bojonegoro',
-    imageUrl: '/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_ledre_bojonegoro_1796872325139.jpg',
     diaryUnlockIds: ['catatan_01', 'resep_keluarga'],
     regionUnlockIds: ['bojonegoro'],
     description:
@@ -259,7 +259,7 @@ export const LEVELS_CONFIG: Record<LevelId, LevelConfig> = {
     textbookRef: 'Menghitung jarak peta Bojonegoro–Lamongan, ongkir, dan proporsi masakan',
     dishName: 'Soto Ayam Lamongan',
     cityOrigin: 'Kab. Lamongan',
-    imageUrl: '/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_soto_lamongan_1796872324475.jpg',
     diaryUnlockIds: ['catatan_02', 'peta_perjalanan'],
     regionUnlockIds: ['lamongan'],
     description:
@@ -348,7 +348,7 @@ export const LEVELS_CONFIG: Record<LevelId, LevelConfig> = {
     textbookRef: 'Membandingkan harga bahan, efisiensi BBM, dan laju produksi per jam',
     dishName: 'Rawon Daging Khas Jawa Timur',
     cityOrigin: 'Kota Surabaya & Pasuruan',
-    imageUrl: '/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/kuliner_rawon_jatim_1796872325508.jpg',
     diaryUnlockIds: ['catatan_03', 'tips_usaha'],
     regionUnlockIds: ['surabaya', 'sidoarjo', 'pasuruan_kab'],
     description:
@@ -428,7 +428,7 @@ export const LEVELS_CONFIG: Record<LevelId, LevelConfig> = {
     textbookRef: 'Penerapan terpadu untuk Festival Kuliner Jawa Timur',
     dishName: 'Paket Festival Kuliner Jawa Timur',
     cityOrigin: 'Madiun — Surabaya — Malang',
-    imageUrl: '/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
+    imageUrl: '/dapur-rasio/src/assets/images/hero_warung_bojonegoro_hidup_1796874327105.jpg',
     diaryUnlockIds: ['koleksi_pengetahuan'],
     regionUnlockIds: ['madiun_kota', 'malang_kota', 'malang_kab'],
     description:
