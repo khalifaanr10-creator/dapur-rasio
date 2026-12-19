@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Kuliner Matematika Jawa Timur",
+  "description": "Game edukasi matematika kelas VII SMP/MTs berbasis etnomatematika kuliner tradisional Jawa Timur untuk materi Bab 3 Rasio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

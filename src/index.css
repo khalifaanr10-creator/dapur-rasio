@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFF9EC;
+    color: #4A354A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.kawaii-card {
+  background-color: #FFFFFF;
+  border: 2px solid #EFE2D3;
+  border-radius: 22px;
+  box-shadow: 0 8px 20px rgba(107, 82, 107, 0.07);
+}
+
+.kawaii-soft-card {
+  border-radius: 20px;
+  border: 2px solid #F0E3D8;
+  box-shadow: 0 6px 16px rgba(107, 82, 107, 0.05);
+}
+
+.kawaii-btn {
+  border-radius: 9999px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+  box-shadow: 0 4px 0 rgba(107, 82, 107, 0.16);
+}
+
+.kawaii-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 0 rgba(107, 82, 107, 0.18);
+}
+
+.kawaii-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(107, 82, 107, 0.16);
+}
+
+.math-expr {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+/* Traveling colorful border around hero title frame */
+@property --frame-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes spinFrameGradient {
+  0% {
+    --frame-angle: 0deg;
+  }
+  100% {
+    --frame-angle: 360deg;
+  }
+}
+
+.animated-traveling-frame {
+  background: conic-gradient(
+    from var(--frame-angle),
+    #F28B82,
+    #FFD166,
+    #80C8AE,
+    #89B8F8,
+    #B695EE,
+    #F28B82
+  );
+  animation: spinFrameGradient 6s linear infinite;
+}
+
+/* Real soft radial light glow shimmer (no emoticons) */
+@keyframes lightFloatGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-8px) scale(1.12);
+  }
+}
+
+.real-light-orb {
+  background: radial-gradient(
+    circle,
+    rgba(255, 232, 163, 0.92) 0%,
+    rgba(255, 206, 130, 0.48) 42%,
+    rgba(255, 249, 236, 0) 75%
+  );
+  animation: lightFloatGlow 3.6s ease-in-out infinite;
+}
+
+.real-light-orb-mint {
+  background: radial-gradient(
+    circle,
+    rgba(195, 244, 224, 0.85) 0%,
+    rgba(148, 222, 194, 0.35) 45%,
+    rgba(255, 249, 236, 0) 75%
+  );
+  animation: lightFloatGlow 4.4s ease-in-out infinite reverse;
+}
+
+/* Glowing blinking beacon for buttons students must click */
+@keyframes ctaBeaconPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(242, 139, 130, 0.72), 0 0 12px 2px rgba(255, 209, 102, 0.55), 0 4px 0 rgba(107, 82, 107, 0.18);
+    filter: brightness(1);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(242, 139, 130, 0), 0 0 24px 6px rgba(255, 209, 102, 0.92), 0 5px 0 rgba(107, 82, 107, 0.22);
+    filter: brightness(1.06);
+  }
+}
+
+.btn-cta-beacon {
+  position: relative;
+  animation: ctaBeaconPulse 1.5s ease-in-out infinite;
+  outline: 2px solid rgba(255, 224, 130, 0.9);
+  outline-offset: 2px;
+}
+
+/* Sparkling glossy shimmer sweep for simulation toggle buttons */
+@keyframes sparkleSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  55%, 100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+.btn-sparkle-cta {
+  position: relative;
+  overflow: hidden;
+  animation: ctaBeaconPulse 1.5s ease-in-out infinite;
+  outline: 2px solid rgba(255, 214, 102, 0.95);
+  outline-offset: 2px;
+}
+
+.btn-sparkle-cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.72) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  pointer-events: none;
+  animation: sparkleSweep 2.1s ease-in-out infinite;
+}
+
+/* Traveling dash flow on map paths */
+@keyframes mapRouteFlow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.map-route-flow {
+  animation: mapRouteFlow 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-cta-beacon,
+  .btn-sparkle-cta,
+  .btn-sparkle-cta::after,
+  .animated-traveling-frame,
+  .real-light-orb,
+  .real-light-orb-mint,
+  .map-route-flow {
+    animation: none !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF9EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #DFC9D4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A8B7;
+}
